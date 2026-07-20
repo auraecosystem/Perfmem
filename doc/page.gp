@@ -17,10 +17,6 @@ OPTIONS:
 
 SEE ALSO:
 
-|
-
--------------------------------------------------------------------  
-
 [PERF-KMEM(1)   ]                [perf Manual]                  [ PERF-KMEM(1)]
 NAME         top
 
